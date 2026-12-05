@@ -1,5 +1,10 @@
 # CHANGES to the 'XMod' package
 
+## 3.01 (2026-12-05)
+
+ * (05/12/26) small change to tst/extra/issue9.tst:
+              test the group structure rather than specific generators
+
 ## 2.99 (2026-08-19)
 
  * (19/08/26) Replaced the test files in the tst/manual/ folder by examples

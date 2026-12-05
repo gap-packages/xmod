@@ -42,8 +42,9 @@ Crossed module xmod([s3s3=>s3d]) :-
   These 2 automorphisms generate the group of automorphisms.
 : associated cat1-group is [s3s3=>s3d]
 
-gap> A2 := AutomorphismPermGroup( X2 );
-Group([ (1,3,2)(4,6,5)(7,9,8), (2,3)(5,6)(8,9) ])
+gap> A2 := AutomorphismPermGroup( X2 );;
+gap> StructureDescription( A2 );    
+"S3"
 
 gap> SetInfoLevel( InfoXMod, saved_infolevel_xmod );; 
 gap> STOP_TEST( "issue9.tst", 10000 );
