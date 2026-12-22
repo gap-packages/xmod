@@ -27,7 +27,7 @@ The double groupoids constructed here are special
 in that all four arrows come from the same groupoid.
 We call these <E>edge-symmetric</E> double groupoids.
 <P/> 
-This material in this chapter is experimental.
+The material in this chapter is experimental.
 It was started in 2023, in version 2.91,
 and extensively revised in 2025, for version 2.95.
 Further extensions are likely in due course.
@@ -121,7 +121,7 @@ The <E>boundary</E> of the square is the loop
 The <E>boundary condition</E> which <M>m_1</M> has to satisfy
 is that <M>\partial m_1 = p_1</M>. 
 (Beware a possible source of confusion.
-In the example code it is convenient of define arrow
+In the example code it is convenient to define arrow
 <C>a1 := Arrow( Gs3, (7,8), -6, -5 );</C>
 whereas, in the description, <M>a_1 = (7,8)</M>.
 Similarly for all the other arrows.)

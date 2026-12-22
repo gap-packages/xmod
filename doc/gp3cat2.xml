@@ -325,9 +325,9 @@ with source the up and left cat<M>^1</M>-groups in <M>\calC</M>.
 For the operations <C>(Pre)Cat2GroupMorphismByGroupHomomorphisms</C> 
 the third parameter <C>mors</C> is the list <M>[\gamma,\rho,\xi,\pi]</M>. 
 <P/> 
-The example constructs an automorphism of <C>c2a</C> is two ways, 
+The example constructs an automorphism of <C>c2a</C> in two ways, 
 using the two methods described above, 
-an d verifies that the result is the same in each case. 
+and verifies that the result is the same in each case. 
 </Description>
 </ManSection>
 <Example><![CDATA[
