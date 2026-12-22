@@ -92,7 +92,7 @@ gap> m := PermAutomorphismAs2dGroupMorphism( C3, a );
    <Attr Name="InnerAutomorphismPermGroup"
          Arg="2d-gp" />
 <Description>
-The crosssed module inner automorphisms <M>\alpha_r = (\sigma_r,\rho_r)</M> 
+The crossed module inner automorphisms <M>\alpha_r = (\sigma_r,\rho_r)</M> 
 for <M>r \in R</M> described in <Ref Oper="InnerAutomorphismXMod"/>
 form a subgroup of the automorphism group, 
 and so the <C>InnerAutomorphismPermGroup</C> of <M>\calX</M>

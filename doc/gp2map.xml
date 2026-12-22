@@ -315,7 +315,7 @@ Morphism of cat1-groups :-
          Arg="IsCat1GroupMorphism" />
 <Description>
 If <M>(\sigma,\rho) : \calX_1 \to \calX_2</M> and <M>\calC_1,\calC_2</M> 
-are the cat<M>^1</M>-groups accociated to <M>\calX_1, \calX_2</M>, then
+are the cat<M>^1</M>-groups associated to <M>\calX_1, \calX_2</M>, then
 the associated morphism of cat<M>^1</M>-groups is <M>(\gamma,\rho)</M> 
 where <M>\gamma(r_1,s_1) = (\rho r_1, \sigma s_1)</M>. 
 <P/>
@@ -406,7 +406,7 @@ Morphism of cat1-groups :-
 The attribute  
 <C>SmallerDegreePermutationRepresentation2DimensionalGroup</C> 
 is obtained by calling <C>SmallerDegreePermutationRepresentation</C>  
-on the source and range to obtain the an isomorphism for the pre-xmod 
+on the source and range to obtain an isomorphism for the pre-xmod 
 or pre-cat<M>^1</M>-group. 
 </Description>
 </ManSection>
@@ -501,7 +501,7 @@ and <M>\pi_2(\phi) : \pi_2(\partial) \to \pi_2(\partial')</M>.
 A morphism <M>\phi</M> is a <E>quasi-isomorphism</E> 
 if both <M>\pi_1(\phi)</M> and <M>\pi_2(\phi)</M> are isomorphisms. 
 Two crossed modules <M>\calX,\calX'</M> are <E>quasi-isomorphic</E> 
-is there exists a sequence of quasi-isomorphisms 
+if there exists a sequence of quasi-isomorphisms 
 <Display>
 \calX ~=~ \calX_1 ~\leftrightarrow~ \calX_2 ~\leftrightarrow~ \calX_3 
 ~\leftrightarrow~ \cdots ~\longleftrightarrow~ \calX_{\ell} ~=~ \calX'

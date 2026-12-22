@@ -148,7 +148,7 @@
  * (09/10/19) Cat1GroupOfXMod now a record storing embeddings of S,R in G 
  * (01/10/19) added second example in section 8.2.14 
  * (10/09/19) added methods for (Pre)CrossedSquareBy(Pre)XMods 
- * (09/09/19) revised CrossedSquare consructors to use diag, not the action
+ * (09/09/19) revised CrossedSquare constructors to use diag, not the action
  * (06/09/19) added allcat2pos to CatnGroupLists(G) 
  * (03/09/19) major revision: PreCat2Group and DetermineRemainingCat1Groups
  * (02/09/19) replaced IsEndomorphismCat1Group by IsCat1GroupByEndomorphisms
@@ -452,7 +452,7 @@
  * (27/07/11) ViewObj, PrintObj, Display, Name now methods for 2d-groups. 
  * (19/07/11) IsUp2dMapping now a category. 
               InducedXMod( s4, s3b, s3b ) fails due to iso to pc-group, 
-              fo forced (for now) an isomorphism to a perm group. 
+              so forced (for now) an isomorphism to a perm group. 
  * (18/07/11) Centre of an xmod no longer works, so brought back XModCentre. 
  * (16/07/11) Introduced a range of new categories in files 
               `dom2d.gd`, `dom2d.gi`, `map2d.gd`, `map2d.gi`. 
@@ -504,7 +504,7 @@
    and added the function XModBuildManual() to the `util.gi` file.
  * Improved AutomorphismPermGroup for crossed modules, and introduced 
    a special method for conjugation crossed modules.
- * Substantial revisons made to XModByCentralExtension, NorrieXMod, 
+ * Substantial revisions made to XModByCentralExtension, NorrieXMod, 
    LueXMod, ActorXMod, and InclusionInducedXModByCopower. 
  * Reintroduced the Cat1Select operation.
 

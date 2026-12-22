@@ -391,7 +391,7 @@ Then there is a crossed square with groups <M>[G,\Inn(G),\Inn(G),\Aut(G)]</M>
 where the upper and left boundaries are the maps <M>g \mapsto \iota_g</M>,
 where <M>\iota_g</M> is conjugation of <M>G</M> by <M>g</M>,  
 and the right and down boundaries are inclusions. 
-The crossed pairing is gived by <M>\iota_g \boxtimes \iota_h = [g,h]</M>.
+The crossed pairing is given by <M>\iota_g \boxtimes \iota_h = [g,h]</M>.
 </Description>
 </ManSection>
 <P/>
@@ -736,8 +736,8 @@ true
 
 To specify a sub-crossed square of <M>\calS</M> we may specify four
 subgroups of the four groups in <M>\calS</M>.
-If these define five sub-crossed modules, and these comc
-bine together
+If these define five sub-crossed modules, and these combine
+together
 satisfactorily, then a crossed square is produced.
 
 <ManSection>

@@ -107,7 +107,7 @@ Improved <Ref Oper="AutomorphismPermGroup"/> for crossed modules,
 and introduced a special method for conjugation crossed modules.
 </Item>
 <Item>
-Substantial revisons made to <Ref Oper="XModByCentralExtension"/>; 
+Substantial revisions made to <Ref Oper="XModByCentralExtension"/>; 
 <Ref Oper="NorrieXMod"/>; <Ref Oper="LueXMod"/>; <Ref Oper="ActorXMod"/>; 
 and <Ref Oper="InducedXModByCopower"/>. 
 </Item>

@@ -89,7 +89,7 @@ in terms of the corresponding derivation  <M>\chi</M>  of
    <Oper Name="DerivationImage" 
          Arg="chi r" />
 <Description>
-A derivation <M>\chi</M> is stored like a group homomorphisms 
+A derivation <M>\chi</M> is stored like a group homomorphism 
 by specifying the images of the generating set 
 <C>StrongGeneratorsStabChain( StabChain(R) )</C> of the range <M>R</M>. 
 This set of images is stored as the attribute <C>UpGeneratorImages</C> 

@@ -144,7 +144,7 @@ which will provide examples of pre-crossed modules
 (their implementation will require interaction with graph-theoretic
 functions in &GAP; 4). 
 There are also plans to implement cat<M>^2</M>-groups, 
-and conversion betwen these and crossed squares. 
+and conversion between these and crossed squares. 
 <P/>
 The equivalent categories  <C>XMod</C>  (crossed modules) and
 <C>Cat1</C> (cat<M>^1</M>-groups) are also equivalent to  <C>GpGpd</C>, 

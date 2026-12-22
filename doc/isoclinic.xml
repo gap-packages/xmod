@@ -42,7 +42,7 @@ is a normal sub-precrossed module of
 then the quotient precrossed module is 
 <M>(\partial : S_2/S_1 \to R_2/R_1)</M>
 with the induced boundary and action maps. 
-Quotienting a precrossed module by it's Peiffer subgroup 
+Quotienting a precrossed module by its Peiffer subgroup 
 is a special case of this construction. 
 (Permutation representations vary between different versions of &GAP;.) 
 </Description>
@@ -311,7 +311,7 @@ gap> Q24 := CentralQuotient( d24);  IdGroup( Q24 );
    <Prop Name="IsFaithful2DimensionalGroup"
          Arg="X0" />
 <Description>
-A crossed module is <E>abelian</E> if it equal to its centre. 
+A crossed module is <E>abelian</E> if it is equal to its centre. 
 This is the case when the range group is abelian and the action is trivial. 
 <P/>
 A crossed module is <E>aspherical</E> if the boundary has trivial kernel. 
@@ -365,7 +365,7 @@ A series is <E>central</E> if all its factors are central.
 <M>\calX</M> is <E>soluble</E> if it has a series 
 all of whose factors are abelian. 
 <P/>
-<M>\calX</M> is <E>nilpotent</E> is it has a series 
+<M>\calX</M> is <E>nilpotent</E> if it has a series 
 all of whose factors are central factors of <M>\calX</M>. 
 <P/>
 The <E>lower central series</E> of <M>\calX</M> 
@@ -447,7 +447,7 @@ representatives of the isomorphism classes of crossed modules
 with source <M>S</M> and range <M>R</M>. 
 <P/> 
 If <C>L</C> is a list returned by, for example, <C>AllXModsWithGroups(S,R)</C>, 
-then the isomorphism class representatives for this list is returned by 
+then the isomorphism class representatives for this list are returned by 
 <C>IsomorphismClassRepresentatives2dGroups(L)</C>. This result is the same 
 as that given by <C>AllXModsUpToIsomorphism(S,R)</C>. 
 <P/>

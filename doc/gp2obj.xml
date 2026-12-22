@@ -796,7 +796,7 @@ cat<M>^1</M>-groups.
 <Description>
 This operation constructs examples of cat<M>^1</M>-groups of the form 
 <M>G \times G \Rightarrow G</M>. 
-The tail map is the identity on the first factor and kills of the second, 
+The tail map is the identity on the first factor and kills off the second, 
 while the head map does the reverse. 
 The range embedding maps <M>G</M> to the diagonal in <M>G \times G</M>. 
 The corresponding crossed module is isomorphic to the identity crossed 
@@ -1076,7 +1076,7 @@ The action of  <M>R</M>  on  <M>S</M>  is conjugation in  <M>G</M>  via the embe
 of  <M>R</M>  in  <M>G</M>.
 <P/>
 As from version 2.74, the attribute <C>PreCat1GroupRecordOfPreXMod</C> 
-of a pre-crossed modute <M>X = (\partial : S \to R)</M> 
+of a pre-crossed module <M>X = (\partial : S \to R)</M> 
 returns a record with fields 
 <List>
 <Item>
