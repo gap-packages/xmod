@@ -59,6 +59,7 @@
   <year>2000</year>
   <volume>10</volume>
   <pages>407--424</pages>
+  <doi>10.1142/S0218196700000170</doi>
 </article></entry>
 
 <entry id="AW2"><article>
@@ -71,6 +72,7 @@
   <year>2010</year>
   <volume>18</volume>
   <pages>473-495</pages>
+  <doi>10.1007/s10485-008-9183-y</doi>
 </article></entry>
 
 <entry id="AOW"><article>
@@ -85,6 +87,7 @@
   <year>2023</year>
   <volume>114</volume>
   <pages>267-281</pages>
+  <doi>10.1016/j.jsc.2022.04.020</doi>
 </article></entry>
 
 <entry id="B82"><inproceedings>
@@ -102,6 +105,7 @@
   <series>London Math. Soc. Lecture Note Series</series>
   <pages>215--238</pages>
   <publisher>Cambridge University Press</publisher>
+  <doi>10.1017/cbo9780511758935.012</doi>
 </inproceedings></entry>
 
 <entry id="B18"><article>
@@ -189,6 +193,7 @@ with applications to homotopy <M>2</M>-types</title>
   <year>2003</year>
   <volume>35</volume>
   <pages>59--72</pages>
+  <doi>10.1016/S0747-7171(02)00103-7</doi>
 </article></entry>
 
 <entry id="E1"><phdthesis>
@@ -211,6 +216,7 @@ with applications to homotopy <M>2</M>-types</title>
   <year>1987</year>
   <volume>46</volume>
   <pages>117--136</pages>
+  <doi>10.1016/0022-4049(87)90089-2</doi>
 </article></entry>
 
 \bibitem{ellis:le} 
@@ -230,6 +236,7 @@ Experimental Math.\/ {\bf 23} (2014) 383--389.
   <year>2014</year>
   <volume>23</volume>
   <pages>383--389</pages>
+  <doi>10.1080/10586458.2014.912059</doi>
 </article></entry>
 
 <entry id="G1"><article>
@@ -241,6 +248,7 @@ Experimental Math.\/ {\bf 23} (2014) 383--389.
   <year>1990</year>
   <volume>18</volume>
   <pages>2703--2734</pages>
+  <doi>10.1080/00927879008824046</doi>
 </article></entry>
 
 <entry id="IOU1"><article>
@@ -268,6 +276,7 @@ Experimental Math.\/ {\bf 23} (2014) 383--389.
   <year>1990</year>
   <volume>129</volume>
   <pages>136--158</pages>
+  <doi>10.1016/0021-8693(90)90244-I</doi>
 </article></entry>
 
 <entry id="L1"><article>
@@ -279,6 +288,7 @@ Experimental Math.\/ {\bf 23} (2014) 383--389.
   <year>1982</year>
   <volume>24</volume>
   <pages>179--202</pages>
+  <doi>10.1016/0022-4049(82)90014-7</doi>
 </article></entry>
 
 <entry id="MW"><article>
@@ -321,6 +331,7 @@ Experimental Math.\/ {\bf 23} (2014) 383--389.
   <year>1990</year>
   <volume>118</volume>
   <pages>129--146</pages>
+  <doi>10.24033/bsmf.2140</doi>
 </article></entry>
 
 <entry id="W2"><article>
@@ -332,6 +343,7 @@ Experimental Math.\/ {\bf 23} (2014) 383--389.
   <year>1948</year>
   <volume>49</volume>
   <pages>610--640</pages>
+  <doi>10.2307/1969048</doi>
 </article></entry>
 
 <entry id="W1"><article>
@@ -343,6 +355,7 @@ Experimental Math.\/ {\bf 23} (2014) 383--389.
   <year>1949</year>
   <volume>55</volume>
   <pages>453--496</pages>
+  <doi>10.1090/S0002-9904-1949-09213-3</doi>
 </article></entry>
 
 </file>
