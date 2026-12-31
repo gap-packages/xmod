@@ -2,7 +2,7 @@
 ##
 #W  gpgpd.gd                   GAP4 package `XMod'               Chris Wensley
 ##
-#Y  Copyright (C) 2001-2020, Chris Wensley et al,  
+#Y  Copyright (C) 2001-2026, Chris Wensley et al,  
 
 ############################################################################# 
 ## 
@@ -37,10 +37,9 @@ BindGlobal( "IsGroupGroupoidElementType",
 
 ############################################################################## 
 ## 
-#O  GroupGroupoidElement( <cat1>, <obj>, <obj> ) 
+#O  GroupGroupoidElement( <cat1>, <obj> ) 
 ## 
-DeclareOperation( "GroupGroupoidElement", 
-    [ IsPreCat1Group, IsObject, IsObject ] ); 
+DeclareOperation( "GroupGroupoidElement", [ IsPreCat1Group, IsObject ] ); 
 
 ############################################################################## 
 ## 
