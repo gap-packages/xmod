@@ -1,5 +1,9 @@
 # CHANGES to the 'XMod' package
 
+## 3.01dev (2026-12-31)
+
+ * (31/12/26) changed GroupGroupoidElement, not specifying the root
+
 ## 3.01 (2026-12-05)
 
  * (05/12/26) small change to tst/extra/issue9.tst:

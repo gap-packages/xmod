@@ -1471,9 +1471,9 @@ The operation <C>GroupGroupoid</C> implements this construction.
          Arg="precat1" /> 
 <Description>
 In this example we start with a cat<M>^1</M>-group
-<M>(C_6 \times C2 \to C_6)</M>,
+<M>(C_6 \times C_2 \to C_6)</M>,
 and form the associated group groupoid <C>gg12</C>.
-The associated crossed module has the form <M>[C_2 \to C6]</M>, 
+The associated crossed module has the form <M>[C_2 \to C_6]</M>, 
 and the boundary has index <M>3</M> in the range, 
 so the groupoid has three connected components, each with two objects.
 <P/> 
@@ -1484,6 +1484,7 @@ so the groupoid has three connected components, each with two objects.
 gap> C12 := Cat1Select( 12, 5, 7 );; 
 gap> PC12 := Image( IsomorphismPermObject( C12 ) );
 [Group( [ (5,6,7), (3,4), (1,2) ] ) => Group( [ (3,4)(5,7,6) ] )]
+gap> SetName( PC12, "PC12" );
 gap> MappingGeneratorsImages( TailMap( PC12 ) );
 [ [ (5,6,7), (3,4), (1,2) ], [ (5,6,7), (3,4), (3,4) ] ]
 gap> MappingGeneratorsImages( HeadMap( PC12 ) );
@@ -1530,18 +1531,32 @@ we have to convert <M>g \in G</M> into a new type of object,
 </Item>
 </List>
 In the example we pick a particular pair of elements <M>g_1,g_2 \in G</M>, 
-construct group groupoid elements <M>e_1,e_2</M> from them, 
+construct group groupoid elements <M>e_1,e_2</M> from them which compose, 
 and show that <M>g_1*g_2</M> and <M>e_1*e_2</M> give very different results. 
 (Warning: at present iterators for object groups and homsets do not work.)
 </Description>
 </ManSection>
 <P/>
 <Example><![CDATA[
-gap> p2 := Pieces( gg12 )[2];;
-gap> obs2 := p2!.objects; 
-[ (5,6,7), (3,4)(5,6,7) ]
-gap> RaysOfGroupoid( p2 );
-[ (5,6,7)>-(5,6,7)->(5,6,7), (5,6,7)>-(1,2)(3,4)(5,6,7)->(3,4)(5,6,7) ]
+gap> g1 := (1,2)(5,6,7);; g2 := (1,2)(3,4)(5,6,7);;
+gap> g1 * g2;
+(3,4)(5,7,6)
+gap> e1 := GroupGroupoidElement( PC12, g1 );
+(3,4)(5,6,7)>-(1,2)(5,6,7)->(5,6,7)
+gap> e2 := GroupGroupoidElement( PC12, g2 );       
+(5,6,7)>-(1,2)(3,4)(5,6,7)->(3,4)(5,6,7)
+gap> e1 * e2;
+(3,4)(5,6,7)>-(3,4)(5,6,7)->(3,4)(5,6,7)
+gap> g3 := (1,2)(5,7,6);;  g2 * g3;         
+(3,4)
+gap> e3 := GroupGroupoidElement( PC12, g3 );
+(3,4)(5,7,6)>-(1,2)(5,7,6)->(5,7,6)
+gap> [ e3!.tail, e3!.element, e3!.head, e3!.tailid, e3!.headid ];
+[ (3,4)(5,7,6), (1,2)(5,7,6), (5,7,6), (3,4)(5,7,6), (5,7,6) ]
+gap> [ e3!.precat1, e3!.root ];  
+[ PC12, (5,7,6) ]
+gap> e2 * e3;                               
+fail
 ]]></Example>
 
 </Section>

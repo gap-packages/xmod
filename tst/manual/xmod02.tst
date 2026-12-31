@@ -524,10 +524,11 @@ true
 gap> IsSubPreCat1Group( C, S );
 true
 
-# doc/gp2obj.xml:1483-1500
+# doc/gp2obj.xml:1483-1501
 gap> C12 := Cat1Select( 12, 5, 7 );; 
 gap> PC12 := Image( IsomorphismPermObject( C12 ) );
 [Group( [ (5,6,7), (3,4), (1,2) ] ) => Group( [ (3,4)(5,7,6) ] )]
+gap> SetName( PC12, "PC12" );
 gap> MappingGeneratorsImages( TailMap( PC12 ) );
 [ [ (5,6,7), (3,4), (1,2) ], [ (5,6,7), (3,4), (3,4) ] ]
 gap> MappingGeneratorsImages( HeadMap( PC12 ) );
@@ -542,12 +543,26 @@ gap> ObjectList( p1 );
 gap> RaysOfGroupoid( p1 );
 [ ()>-()->(), ()>-(1,2)(3,4)->(3,4) ]
 
-# doc/gp2obj.xml:1539-1545
-gap> p2 := Pieces( gg12 )[2];;
-gap> obs2 := p2!.objects; 
-[ (5,6,7), (3,4)(5,6,7) ]
-gap> RaysOfGroupoid( p2 );
-[ (5,6,7)>-(5,6,7)->(5,6,7), (5,6,7)>-(1,2)(3,4)(5,6,7)->(3,4)(5,6,7) ]
+# doc/gp2obj.xml:1540-1560
+gap> g1 := (1,2)(5,6,7);; g2 := (1,2)(3,4)(5,6,7);;
+gap> g1 * g2;
+(3,4)(5,7,6)
+gap> e1 := GroupGroupoidElement( PC12, g1 );
+(3,4)(5,6,7)>-(1,2)(5,6,7)->(5,6,7)
+gap> e2 := GroupGroupoidElement( PC12, g2 );       
+(5,6,7)>-(1,2)(3,4)(5,6,7)->(3,4)(5,6,7)
+gap> e1 * e2;
+(3,4)(5,6,7)>-(3,4)(5,6,7)->(3,4)(5,6,7)
+gap> g3 := (1,2)(5,7,6);;  g2 * g3;         
+(3,4)
+gap> e3 := GroupGroupoidElement( PC12, g3 );
+(3,4)(5,7,6)>-(1,2)(5,7,6)->(5,7,6)
+gap> [ e3!.tail, e3!.element, e3!.head, e3!.tailid, e3!.headid ];
+[ (3,4)(5,7,6), (1,2)(5,7,6), (5,7,6), (3,4)(5,7,6), (5,7,6) ]
+gap> [ e3!.precat1, e3!.root ];  
+[ PC12, (5,7,6) ]
+gap> e2 * e3;                               
+fail
 
 #
 gap> STOP_TEST("xmod02.tst", 1);
