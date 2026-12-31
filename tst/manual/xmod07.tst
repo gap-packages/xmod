@@ -100,7 +100,7 @@ gap> jX24 := InducedXMod( X24, alpha );;
 gap> StructureDescription( jX24 );
 [ "C2 x GL(2,3)", "S4" ]
 
-# doc/gp2ind.xml:245-269
+# doc/gp2ind.xml:245-257
 ## Section 7.2.1 : Example 4 
 gap> d12b := Subgroup( d24, [ a^2, b ] );;
 gap> SetName( d12b, "d12b" ); 
@@ -110,22 +110,10 @@ gap> Z12 := InducedXMod( d24, d12b, c6b );
 i*([c6b->d12b])
 gap> StructureDescription( Z12 );
 [ "C6 x C6", "D24" ]
-gap> Display( MorphismOfInducedXMod( Z12 ) );
-Morphism of crossed modules :- 
-: Source = [c6b->d12b] with generating sets:
-  [ ( 6, 8)( 7, 9)(10,12,11) ]
-  [ ( 6, 8)( 7, 9)(10,12,11), ( 7, 9)(11,12) ]
-:  Range = i*([c6b->d12b]) with generating sets:
-  [ ( 4, 5)( 6, 7)( 8, 9)(10,11)(12,13)(14,15), 
-  ( 4, 6, 8)( 5, 7, 9)(10,12,14)(11,13,15), 
-  ( 4,10)( 5,11)( 6,12)( 7,13)( 8,14)( 9,15), (1,2,3) ]
-  [ ( 6, 7, 8, 9)(10,11,12), ( 7, 9)(11,12) ]
-: Source Homomorphism maps source generators to:
-  [ ( 4, 9, 6, 5, 8, 7)(10,15,12,11,14,13) ]
-: Range Homomorphism maps range generators to:
-  [ ( 6, 8)( 7, 9)(10,12,11), ( 7, 9)(11,12) ]
+gap> MorphismOfInducedXMod( Z12 );  
+[[c6b->d12b] => i*([c6b->d12b])]
 
-# doc/gp2ind.xml:281-288
+# doc/gp2ind.xml:269-276
 gap> all := AllInducedXMods( q8 );;
 gap> L := List( all, x -> Source( x ) );;
 gap> Sort( L, function(g,h) return Size(g) < Size(h); end );;
